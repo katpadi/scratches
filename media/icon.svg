@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Minimal geometric paw scratchpad icon">
+  <rect x="24" y="16" width="80" height="96" fill="#f4df8d"/>
+  <rect x="24" y="16" width="80" height="20" fill="#2f8f88"/>
+  <path d="M24 28h80v8H24z" fill="#2f8f88"/>
+
+  <circle cx="42" cy="26" r="3" fill="#175a56"/>
+  <circle cx="56" cy="26" r="3" fill="#175a56"/>
+  <circle cx="72" cy="26" r="3" fill="#175a56"/>
+  <circle cx="86" cy="26" r="3" fill="#175a56"/>
+
+  <rect x="36" y="51" width="42" height="5" rx="2.5" fill="#caa85a"/>
+  <rect x="36" y="66" width="31" height="5" rx="2.5" fill="#caa85a"/>
+  <rect x="36" y="81" width="36" height="5" rx="2.5" fill="#caa85a"/>
+
+  <circle cx="82" cy="76" r="12" fill="#2f2a26"/>
+  <circle cx="66" cy="60" r="6" fill="#2f2a26"/>
+  <circle cx="80" cy="53" r="6" fill="#2f2a26"/>
+  <circle cx="94" cy="60" r="6" fill="#2f2a26"/>
+
+  <path d="M91 91l8 14" stroke="#cf5f4f" stroke-width="5" stroke-linecap="round"/>
+  <path d="M101 88l6 15" stroke="#cf5f4f" stroke-width="5" stroke-linecap="round"/>
+  <path d="M111 85l4 14" stroke="#cf5f4f" stroke-width="5" stroke-linecap="round"/>
+</svg>

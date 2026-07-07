@@ -1,0 +1,129 @@
+{
+  "name": "cursor-global-scratches",
+  "displayName": "Cursor Global Scratches",
+  "description": "A private global scratchpad for Cursor and VS Code windows.",
+  "version": "0.1.1",
+  "publisher": "local",
+  "license": "MIT",
+  "private": true,
+  "icon": "media/icon.png",
+  "keywords": [
+    "cursor",
+    "scratchpad",
+    "notes",
+    "vscode-extension"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/katpadi/scratches.git"
+  },
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "files": [
+    "LICENSE",
+    "README.md",
+    "media/icon.png",
+    "media/icon.svg",
+    "package.json",
+    "src/extension.js"
+  ],
+  "categories": [
+    "Productivity"
+  ],
+  "activationEvents": [
+    "onCommand:cursorGlobalScratches.open",
+    "onCommand:cursorGlobalScratches.new",
+    "onCommand:cursorGlobalScratches.revealStorage",
+    "onView:cursorGlobalScratches.views.scratches"
+  ],
+  "main": "./src/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "cursorGlobalScratches.open",
+        "title": "Scratches: Open Scratch"
+      },
+      {
+        "command": "cursorGlobalScratches.new",
+        "title": "Scratches: New Scratch"
+      },
+      {
+        "command": "cursorGlobalScratches.revealStorage",
+        "title": "Scratches: Reveal Storage Location"
+      },
+      {
+        "command": "cursorGlobalScratches.sidebarNew",
+        "title": "New",
+        "icon": "$(add)"
+      },
+      {
+        "command": "cursorGlobalScratches.sidebarOpen",
+        "title": "Open",
+        "icon": "$(folder-opened)"
+      }
+    ],
+    "views": {
+      "explorer": [
+        {
+          "id": "cursorGlobalScratches.views.scratches",
+          "name": "Scratches"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "Cursor Global Scratches",
+      "properties": {
+        "cursorGlobalScratches.defaultFileName": {
+          "type": "string",
+          "default": "scratch.txt",
+          "description": "The file name used for the first scratch."
+        },
+        "cursorGlobalScratches.autoSaveDelayMs": {
+          "type": "number",
+          "default": 400,
+          "minimum": 100,
+          "description": "Delay before auto-saving scratchpad edits."
+        }
+      }
+    },
+    "menus": {
+      "commandPalette": [
+        {
+          "command": "cursorGlobalScratches.open"
+        },
+        {
+          "command": "cursorGlobalScratches.new"
+        },
+        {
+          "command": "cursorGlobalScratches.revealStorage"
+        },
+        {
+          "command": "cursorGlobalScratches.sidebarNew",
+          "when": "false"
+        },
+        {
+          "command": "cursorGlobalScratches.sidebarOpen",
+          "when": "false"
+        }
+      ],
+      "view/title": [
+        {
+          "command": "cursorGlobalScratches.sidebarNew",
+          "when": "view == cursorGlobalScratches.views.scratches",
+          "group": "navigation"
+        },
+        {
+          "command": "cursorGlobalScratches.sidebarOpen",
+          "when": "view == cursorGlobalScratches.views.scratches",
+          "group": "navigation"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "lint": "node --check src/extension.js",
+    "package": "npx @vscode/vsce package --no-dependencies"
+  },
+  "devDependencies": {}
+}

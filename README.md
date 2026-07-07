@@ -4,6 +4,8 @@ A small Cursor/VS Code extension inspired by IntelliJ Scratches.
 
 Scratches are named notes stored in the extension's global storage folder, outside your workspace. They open in a webview instead of as normal editor files, so they are not part of the project tree and are less likely to be read as code context by AI features.
 
+![Scratches sidebar and webview in Cursor](media/screenshot.png)
+
 ## Use
 
 1. Install the extension locally.
